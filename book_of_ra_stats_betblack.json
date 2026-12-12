@@ -1,0 +1,103 @@
+{
+  "dataset": "Book of Ra - Confronto Statistico RTP e Vincite Massime",
+  "provider": "Novomatic / Greentube",
+  "source": {
+    "name": "Betblack.it",
+    "url": "https://betblack.it/",
+    "description": "Portale informativo italiano dedicato a guide, recensioni tecniche e statistiche sul settore iGaming regolamentato."
+  },
+  "summary": {
+    "versioni_analizzate": 8,
+    "rtp_medio_saga_percent": 94.7,
+    "rtp_piu_alto": {
+      "slot": "Book of Ra Temple of Gold",
+      "valore_percent": 95.28
+    },
+    "vincita_massima_assoluta": {
+      "slot": "Book of Ra Deluxe 6",
+      "moltiplicatore_x": 10180
+    }
+  },
+  "slots": [
+    {
+      "Versione Slot": "Book of Ra Classic",
+      "Anno": 2005,
+      "Ritorno Medio su 100 EUR": 92.13,
+      "RTP (%)": 92.13,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 9,
+      "Volatilita": "Media"
+    },
+    {
+      "Versione Slot": "Book of Ra Deluxe",
+      "Anno": 2008,
+      "Ritorno Medio su 100 EUR": 95.1,
+      "RTP (%)": 95.1,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    },
+    {
+      "Versione Slot": "Book of Ra Deluxe 6",
+      "Anno": 2015,
+      "Ritorno Medio su 100 EUR": 95.03,
+      "RTP (%)": 95.03,
+      "Vincita Massima (x)": 10180,
+      "Vincita Max (con 1 EUR)": 10180,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    },
+    {
+      "Versione Slot": "Book of Ra Temple of Gold",
+      "Anno": 2017,
+      "Ritorno Medio su 100 EUR": 95.28,
+      "RTP (%)": 95.28,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    },
+    {
+      "Versione Slot": "Book of Ra Magic",
+      "Anno": 2018,
+      "Ritorno Medio su 100 EUR": 95.03,
+      "RTP (%)": 95.03,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    },
+    {
+      "Versione Slot": "Book of Ra Mystic Fortunes",
+      "Anno": 2018,
+      "Ritorno Medio su 100 EUR": 95.0,
+      "RTP (%)": 95.0,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    },
+    {
+      "Versione Slot": "Book of Ra Deluxe 10",
+      "Anno": 2019,
+      "Ritorno Medio su 100 EUR": 95.02,
+      "RTP (%)": 95.02,
+      "Vincita Massima (x)": 1144,
+      "Vincita Max (con 1 EUR)": 1144,
+      "Linee di Pagamento": 100,
+      "Volatilita": "Media-Alta"
+    },
+    {
+      "Versione Slot": "Cash Connection Book of Ra",
+      "Anno": 2021,
+      "Ritorno Medio su 100 EUR": 95.0,
+      "RTP (%)": 95.0,
+      "Vincita Massima (x)": 5000,
+      "Vincita Max (con 1 EUR)": 5000,
+      "Linee di Pagamento": 10,
+      "Volatilita": "Alta"
+    }
+  ]
+}
